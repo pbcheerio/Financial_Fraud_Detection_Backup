@@ -1,0 +1,22 @@
+**Initial EDA** 
+
+○ Your project should begin with a notebook where you perform univariate, bivariate, and multivariate exploratory analysis. 
+
+○ Be sure to create relevant graphs that will help you formulate a hypothesis.
+
+○ Keep in mind that we are not only interested in the relationships between our predictors and our target variable, but we are also interested in the relationship amongst predictors. 
+
+**Data cleaning, wrangling & pre-processing**
+
+○ After completing your EDA, you should move forward with creating a notebook where you will clean and wrangle your dataset. 
+This might include dropping null values, removing unnecessary columns, removing outliers, and potentially fixing incorrectly formatted data. 
+
+○ Save this dataframe as a new csv file to be used in the next step.
+
+**Model creation, hyperparameter search, and model evaluation**
+
+○ Once we’ve created this pre-processed dataset, we will then create a notebook where we will create train test splits and implement a RandomForestClassifier or a GradientBoostingClassifier (the choice is yours!) 
+
+○ After training this initial classifier and viewing its accuracy measures, we will then move forward with hyperparameter tuning via GridSearchCV or RandomizedSearchCV (again, the choice is yours!) 
+
+○ Upon finding optimal hyperparameters, we should re-train our model using these hyperparameters, generate predictions for this new model, and output the subsequent F1 score for this classifier. 
