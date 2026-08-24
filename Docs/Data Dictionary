@@ -15,6 +15,7 @@
 ------------------------------------------
 
 ***After Processing:***
+
 *● Amount:* The amount of money transferred - numeric feature
 *● orig_drained_to_zero:* Flag for when fraud occurred and origin account drained to zero - engineered feature
 *● orig_balance_sent:* Redundant Old and New Origin Account Balances, from before and after transactions took place, combined into one column 
