@@ -20,3 +20,7 @@ This might include dropping null values, removing unnecessary columns, removing 
 ○ After training this initial classifier and viewing its accuracy measures, we will then move forward with hyperparameter tuning via GridSearchCV or RandomizedSearchCV (again, the choice is yours!) 
 
 ○ Upon finding optimal hyperparameters, we should re-train our model using these hyperparameters, generate predictions for this new model, and output the subsequent F1 score for this classifier. 
+
+**Final Report**
+
+To conclude this project, answer the 5 questions listed in a separate document attached to your project.
